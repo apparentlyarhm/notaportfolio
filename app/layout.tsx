@@ -7,10 +7,9 @@ import fav from "../public/fav2.ico"
 
 import { Providers } from "./providers";
 
-import Footer from "@/components/Footer";
 import { siteConfig } from "@/config/site";
 import { fontSans } from "@/config/fonts";
-import { Navbar } from "@/components/navbar";
+import { SiteChrome } from "@/components/site-chrome";
 
 
 
@@ -65,9 +64,7 @@ export default function RootLayout({
       >
         <Providers themeProps={{ attribute: "class", defaultTheme: "light" }}>
           <div className="flex flex-col min-h-screen">
-            <Navbar />
-            <main className="flex-1 ">{children}</main>
-            <Footer />
+            <SiteChrome>{children}</SiteChrome>
           </div>
         </Providers>
       </body>
