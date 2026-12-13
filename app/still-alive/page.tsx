@@ -31,7 +31,7 @@ export default function Portal() {
   const [taskQueue, setTaskQueue] = useState<LyricLine[]>([]);
   const [artTaskQueue, setArtTaskQueue] = useState<LyricLine[]>([]);
 
-  const animationFrameId = useRef<number>();
+  const animationFrameId = useRef<number>(undefined);
   const startTime = useRef<number>(0);
   const eventIndex = useRef<number>(0);
 

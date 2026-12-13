@@ -6,6 +6,8 @@ import clsx from "clsx";
 import { bitter, codestuff, nunito } from "@/config/fonts";
 import { MusicConfig } from "@/config/MusicConfig";
 
+import type { JSX } from "react";
+
 export interface props {
   musicConfig: MusicConfig[];
   small: boolean;
